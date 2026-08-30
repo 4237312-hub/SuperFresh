@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Catálogo de Productos (Página 2)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BARRA DE CATEGORÍAS (CON FILTRADO INTERACTIVO) -->
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYMlj_1EIlFUSiyBr0kql8s8dpbXnvHe1MWW9IsMp4BA&s=10" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Carnes y Pescados (Página 2)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    </header>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo con tipos de carne -->
+        <aside class="sidebar-categories">
+            <h3>Tipos de Carne</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoCarne('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('res', event)"> Res</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('pollo', event)"> Pollo y Aves</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('pescado', event)"> Pescados y Mariscos</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('embutidos', event)"> Embutidos y Jamones</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('cerdo', event)">Cerdo</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoCarne('pavo', event)"> Pavo</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Carnes y Pescados - Página 2</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- Res Nuevos -->
+                <div class="product-card" data-tipo="res">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=300" alt="Ribeye Steak">
+                    <h3>Ribeye Steak Importado (400g)</h3>
+                    <p class="price">$14.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="res">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300" alt="Puyazo de Res">
+                    <h3>Corte Puyazo de Res (1 kg)</h3>
+                    <p class="price">$11.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="res">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTILeBZQoubn5fXEYg-Z9dRAoBvvb6pDZ9O5j1FOsb1Dg&s=10" alt="Milanesa de Res">
+                    <h3>Milanesa de Res (500g)</h3>
+                    <p class="price">$5.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Pollo Nuevos -->
+                <div class="product-card" data-tipo="pollo">
+                    <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=300" alt="Nuggets de Pollo">
+                    <h3>Nuggets de Pollo (500g)</h3>
+                    <p class="price">$3.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pollo">
+                    <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=300" alt="Milanesa de Pechuga">
+                    <h3>Milanesa de Pechuga (1 kg)</h3>
+                    <p class="price">$6.00</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Cerdo Nuevos -->
+                <div class="product-card" data-tipo="cerdo">
+                    <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=300" alt="Tocino Ahumado">
+                    <h3>Tocino Ahumado (250g)</h3>
+                    <p class="price">$3.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="cerdo">
+                    <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=300" alt="Lomo Marinado">
+                    <h3>Lomo de Cerdo Marinado (1 kg)</h3>
+                    <p class="price">$7.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Pescado Nuevos -->
+                <div class="product-card" data-tipo="pescado">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=300" alt="Pulpo">
+                    <h3>Pulpo Limpio Congelado (1 kg)</h3>
+                    <p class="price">$13.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pescado">
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300" alt="Trucha">
+                    <h3>Filete de Trucha (500g)</h3>
+                    <p class="price">$8.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pescado">
+                    <img src="https://images.unsplash.com/photo-1510130318145-ad62c656121f?w=300" alt="Mix Mariscada">
+                    <h3>Mix para Mariscada (1 kg)</h3>
+                    <p class="price">$9.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pescado">
+                    <img src="https://images.unsplash.com/photo-1535567465397-7523840f2ae9?w=300" alt="Calamar">
+                    <h3>Anillos de Calamar (500g)</h3>
+                    <p class="price">$6.70</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Embutidos Nuevos -->
+                <div class="product-card" data-tipo="embutidos">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=300" alt="Salami">
+                    <h3>Salami Italiano (200g)</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="embutidos">
+                    <img src="https://images.unsplash.com/photo-1551028150-64b9f398f678?w=300" alt="Pepperoni">
+                    <h3>Pepperoni Rebanado (250g)</h3>
+                    <p class="price">$3.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Pavo Nuevos -->
+                <div class="product-card" data-tipo="pavo">
+                    <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=300" alt="Jamón de Pavo Ahumado">
+                    <h3>Jamón de Pavo Ahumado (250g)</h3>
+                    <p class="price">$3.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pavo">
+                    <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=300" alt="Medallones de Pavo">
+                    <h3>Medallones de Pavo (500g)</h3>
+                    <p class="price">$5.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- Extras finales -->
+                <div class="product-card" data-tipo="res">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=300" alt="T-Bone">
+                    <h3>Corte T-Bone de Res (500g)</h3>
+                    <p class="price">$11.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="cerdo">
+                    <img src="https://images.unsplash.com/photo-1602030638412-bb8dcc0bc8b0?w=300" alt="Chorizo Criollo">
+                    <h3>Chorizo Criollo de Cerdo (500g)</h3>
+                    <p class="price">$3.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="pescado">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=300" alt="Langostinos">
+                    <h3>Langostinos Gigantes (500g)</h3>
+                    <p class="price">$15.00</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <!-- PAGINACIÓN -->
+            <div class="pagination">
+                <a href="carnes.html" class="page-btn">1</a>
+                <a href="productos-pag2.html" class="page-btn active">2</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoCarne(tipo, event) {
+            event.preventDefault(); // Evita que la página salte al hacer clic en el enlace
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            // Cambia la clase active al enlace seleccionado
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            // Muestra u oculta los productos
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

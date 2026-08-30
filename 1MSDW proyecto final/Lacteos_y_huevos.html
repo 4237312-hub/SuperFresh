@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Lácteos y Huevos (Página 1)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=300" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos (3 por fila) + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo -->
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoHelado('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('leche', event)">Leche fresca y UHT</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('queso', event)">Quesos maduros y frescos</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('yogurt', event)">Yogur y lácteos bebiles</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('huevos', event)">Huevos de gallina y codorniz</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('mantequilla', event)">Mantequilla y cremas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('alternativas', event)">Bebidas vegetales y alternativas</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Lácteos y Huevos - Página 1</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- FILA 1 -->
+                <div class="product-card" data-tipo="leche">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&q=80&w=400" alt="Leche Entera">
+                    <h3>Leche entera pasteurizada (1 litro)</h3>
+                    <p class="price">$1.45</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="huevos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLWl2VFYsSUuAcQP8tHmx8rVbj0cnpV-Et5QLi-zKDLw&s=10" alt="Huevos Rojos">
+                    <h3>Huevos frescos de gallina rojos (Cartón x30)</h3>
+                    <p class="price">$4.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="queso">
+                    <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&q=80&w=400" alt="Queso Cheddar">
+                    <h3>Queso Cheddar madurado tajado (250g)</h3>
+                    <p class="price">$3.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="product-card" data-tipo="yogurt">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=400" alt="Yogur Griego">
+                    <h3>Yogur griego natural sin azúcar (500g)</h3>
+                    <p class="price">$2.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="mantequilla">
+                    <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&q=80&w=400" alt="Mantequilla">
+                    <h3>Mantequilla con sal pura de vaca (200g)</h3>
+                    <p class="price">$2.15</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="alternativas">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=400" alt="Bebida de Almendras">
+                    <h3>Bebida vegetal de almendras sin lactosa (1L)</h3>
+                    <p class="price">$2.75</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="product-card" data-tipo="queso">
+                    <img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?auto=format&fit=crop&q=80&w=400" alt="Queso Mozzarella">
+                    <h3>Queso Mozzarella fresco en esfera (200g)</h3>
+                    <p class="price">$3.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="huevos">
+                    <img src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&q=80&w=400" alt="Huevos Orgánicos">
+                    <h3>Huevos orgánicos de libre pastoreo (Docena)</h3>
+                    <p class="price">$3.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="leche">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM5ajbtKcKMwjOrDFknmEd0p4aZV6hNpJhgTQ0zhCYsw&s=10" alt="Leche Semidescremada">
+                    <h3>Leche semidescremada UHT (1 litro)</h3>
+                    <p class="price">$1.35</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="product-card" data-tipo="yogurt">
+                    <img src="https://images.unsplash.com/photo-1571212515416-fef01fc43637?auto=format&fit=crop&q=80&w=400" alt="Yogur de Fresa">
+                    <h3>Yogur bebible sabor fresa (1 litro)</h3>
+                    <p class="price">$2.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="mantequilla">
+                    <img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?auto=format&fit=crop&q=80&w=400" alt="Crema de Leche">
+                    <h3>Crema de leche pura para batir (350ml)</h3>
+                    <p class="price">$2.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="queso">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpaG-Bqnu7-4elUIqXFSB-KL8vQYoJg15pJckcohE39A&s=10" alt="Queso Parmesano">
+                    <h3>Queso Parmesano en cuña madurado (150g)</h3>
+                    <p class="price">$4.25</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="product-card" data-tipo="alternativas">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&q=80&w=400" alt="Bebida de Avena">
+                    <h3>Bebida vegetal de avena cremosa (1 litro)</h3>
+                    <p class="price">$2.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="huevos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgQ7DI1CyGOMDRbLUtRDOoxq30cjC_tioc59Umc_9_Ew&s=10" alt="Huevos de Codorniz">
+                    <h3>Huevos de codorniz frescos (Caja x24)</h3>
+                    <p class="price">$2.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="queso">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7PbCxDwYsRpaSMSjnGinr3GnOKd0EScfDD_uWUMF6oA&s=10" alt="Queso Gouda">
+                    <h3>Queso Gouda holandés tajado (200g)</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 6 -->
+                <div class="product-card" data-tipo="mantequilla">
+                    <img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&q=80&w=400" alt="Crema Agria">
+                    <h3>Crema agria estilo Sour Cream (250g)</h3>
+                    <p class="price">$1.85</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="leche">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&q=80&w=400" alt="Leche Deslactosada">
+                    <h3>Leche deslactosada descremada (1 litro)</h3>
+                    <p class="price">$1.55</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="yogurt">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=400" alt="Kéfir Natural">
+                    <h3>Kéfir de leche natural artesanal (500ml)</h3>
+                    <p class="price">$3.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <!-- PAGINACIÓN -->
+            <div class="pagination">
+                <a href="Lacteos_y_huevos.html" class="page-btn active">1</a>
+        
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoHelado(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

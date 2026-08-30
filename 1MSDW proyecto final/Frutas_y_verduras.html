@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Frutas y Verduras (Página 1)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYMlj_1EIlFUSiyBr0kql8s8dpbXnvHe1MWW9IsMp4BA&s=10" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+
+    <main class="container catalog-layout">
+        
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipo('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipo('frutas', event)">🍎 Frutas Frescas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipo('verduras', event)">🥦 Verduras y Hortalizas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipo('citricos', event)">🍊 Cítricos</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipo('tubérculos', event)">🥔 Tubérculos y Raíces</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipo('hierbas', event)">🌿 Hierbas y Aromáticas</a></li>
+            </ul>
+        </aside>
+
+        <section class="products-section">
+            <h2>Sección de Frutas y Verduras - Página 1</h2>
+            
+            <div class="products-grid" id="grid-frutas">
+
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=300" alt="Manzana Roja">
+                    <h3>Manzana Roja Gala (1 kg)</h3>
+                    <p class="price">$2.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=300" alt="Banano">
+                    <h3>Banano Maduro (1 docena)</h3>
+                    <p class="price">$1.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="citricos">
+                    <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=300" alt="Naranja">
+                    <h3>Naranja de Jugo (1 kg)</h3>
+                    <p class="price">$1.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="verduras">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsvY57GTM9X6WelJ4ZjF1x-8bzZxCAgCSDbnmUGFZpaA&s=10" alt="Brócoli">
+                    <h3>Brócoli Fresco </h3>
+                    <p class="price">$1.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="verduras">
+                    <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=300" alt="Tomate">
+                    <h3>Tomate Ensalada (1 kg)</h3>
+                    <p class="price">$1.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="verduras">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2yrVvZy1fxa4y4DK2BSvv-LHs8eQZdVeFI4wLSweRYQ&s=10" alt="Zanahoria">
+                    <h3>Zanahoria Fresca (1 kg)</h3>
+                    <p class="price">$1.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="tubérculos">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=300" alt="Papa">
+                    <h3>Papa Blanca Lavada (1 kg)</h3>
+                    <p class="price">$1.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="tubérculos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS85_2ssde52bPzv9B4DC9R2clPoxSIhXPbhkpdhFg8VA&s=10" alt="Cebolla">
+                    <h3>Cebolla Amarilla (1 kg)</h3>
+                    <p class="price">$1.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="citricos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSofWtcoAWJcta3Ci4HIrRcEqc8EAy4CRxIegfoLxGLjg&s=10" alt="Limón">
+                    <h3>Limón Persa (1 kg)</h3>
+                    <p class="price">$1.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=300" alt="Piña">
+                    <h3>Piña Golden (1 unidad)</h3>
+                    <p class="price">$2.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=300" alt="Mango">
+                    <h3>Mango Tommy (1 kg)</h3>
+                    <p class="price">$2.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://images.unsplash.com/photo-1587393855524-087f83d95bc9?w=300" alt="Fresas">
+                    <h3>Fresas Frescas (500g)</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="verduras">
+                    <img src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?w=300" alt="Lechuga">
+                    <h3>Lechuga Romana (1 unidad)</h3>
+                    <p class="price">$0.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="verduras">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_JZXXj6BAaJ2v8mz3oq7tVPeH930GRKXrPXGmS16UsA&s=10" alt="Pepino">
+                    <h3>Pepino Verde (1 kg)</h3>
+                    <p class="price">$1.00</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="hierbas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-vl1gx7dpSEuXoa_aWQTvaGsNe__sBhhZvM9cscIaQ&s=10" alt="Cilantro">
+                    <h3>Cilantro Fresco (1 manojo)</h3>
+                    <p class="price">$0.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="hierbas">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=300" alt="Espinaca">
+                    <h3>Espinaca Fresca (250g)</h3>
+                    <p class="price">$1.25</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="tubérculos">
+                    <img src="https://images.unsplash.com/photo-1590165482129-1b8b27698780?w=300" alt="Camote">
+                    <h3>Camote Dulce (1 kg)</h3>
+                    <p class="price">$1.75</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+                <div class="product-card" data-tipo="frutas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfUIOqMzVN77eDh5iejzJDnO0PYj--Z_dHwICSIy_fsA&s=10" alt="Sandía">
+                    <h3>Sandía Personal (1 unidad)</h3>
+                    <p class="price">$3.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="Frutas_y_verduras.html" class="page-btn active">1</a>
+                <a href="Frutas_y_verduras-2.html" class="page-btn">2</a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function filtrarTipo(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Mi Carrito y Pago</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="Index.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link active">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container cart-page-layout">
+        
+        <!-- SECCIÓN IZQUIERDA: LISTA DE PRODUCTOS -->
+        <section class="cart-list-section">
+            <h2>Tu Carrito de Compras</h2>
+            <div id="cart-items-container">
+                <!-- Se llena dinámicamente con JS -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN DERECHA: RESUMEN Y MENÚ DE PAGO -->
+        <section class="checkout-section">
+            <div class="checkout-card">
+                <h3>Resumen de Compra</h3>
+                <div class="summary-row">
+                    <span>Total a Pagar:</span>
+                    <strong id="cart-total-price">$0.00</strong>
+                </div>
+
+                <hr>
+
+                <h3>Menú de Pago</h3>
+                <form id="payment-form" onsubmit="procesarPago(event)">
+                    
+                    <div class="form-group">
+                        <label>Método de Pago</label>
+                        <select id="payment-method" required>
+                            <option value="card">💳 Tarjeta de Crédito / Débito</option>
+                            <option value="transfer">🏦 Transferencia Bancaria</option>
+                            <option value="cash">💵 Pago en Efectivo contra Entrega</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Dirección de Envío</label>
+                        <input type="text" id="address" placeholder="Calle, Av., Número de casa" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="card-num">Número de Tarjeta</label>
+                        <input type="text" id="card-num" maxlength="16" placeholder="1234 5678 9101 1121" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="exp">Vencimiento</label>
+                            <input type="text" id="exp" placeholder="MM/AA" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="password" id="cvv" maxlength="4" placeholder="123" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="checkout-btn">Confirmar y Pagar</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

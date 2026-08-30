@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Panadería (Página 1)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=300" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos (3 por fila) + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo -->
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoHelado('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('panes', event)">Panes artesanales</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('reposteria', event)">Repostería y dulces</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('pastel', event)">Pasteles y tartas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('galletas', event)">Galletas y pastas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('salados', event)">Panes salados y rellenados</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('bolleria', event)">Bollería de desayuno</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Panadería - Página 2</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- FILA 1 -->
+                <div class="product-card" data-tipo="panes">
+                    <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&q=80&w=400" alt="Pan ciabatta">
+                    <h3>Pan Ciabatta italiano artesanal (x2)</h3>
+                    <p class="price">$1.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="reposteria">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX8D9HYrYOlQ1y60la5oQk8AHwerDyOqz2tSm_jYNlAw&s=10" alt="Eclairs de chocolate">
+                    <h3>Éclairs rellenos de crema pastelera (x4)</h3>
+                    <p class="price">$4.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="pastel">
+                    <img src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&q=80&w=400" alt="Pastel Red Velvet">
+                    <h3>Pastel Red Velvet con frosting de queso</h3>
+                    <p class="price">$13.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="product-card" data-tipo="bolleria">
+                    <img src="https://images.unsplash.com/photo-1621236378699-8597faf6a176?auto=format&fit=crop&q=80&w=400" alt="Brioche de Chocolate">
+                    <h3>Pan de leche con pepitas de chocolate (x6)</h3>
+                    <p class="price">$3.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="salados">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTHmq_NvIPB9JMHf9BkS96PrlXmOmgcCf0YkeViGaGiw&s=10" alt="Cachitos de jamon">
+                    <h3>Cachitos de hojaldre rellenos de jamón (x4)</h3>
+                    <p class="price">$3.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=400" alt="Galletas de avena">
+                    <h3>Galletas integrales de avena y pasas (x8)</h3>
+                    <p class="price">$2.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="product-card" data-tipo="panes">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=400" alt="Pan de Centeno">
+                    <h3>Pan de centeno oscuro con semillas de girasol</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="reposteria">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwe3ekhWyEfQH4bO4C632iympM59BN7TcaeYeiZCBI3w&s=10" alt="Palmeras de Hojaldre">
+                    <h3>Palmeras de hojaldre con cobertura de chocolate</h3>
+                    <p class="price">$2.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="pastel">
+                    <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&q=80&w=400" alt="Tarta de Limon">
+                    <h3>Tarta de limón con merengue tostado</h3>
+                    <p class="price">$11.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="product-card" data-tipo="salados">
+                    <img src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&q=80&w=400" alt="Pretzels salados">
+                    <h3>Pretzels horneados con sal marina (Pack x3)</h3>
+                    <p class="price">$2.70</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="bolleria">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=400" alt="Berlinesas">
+                    <h3>Berlinesas rellenas de manjar dulce de leche (x4)</h3>
+                    <p class="price">$3.65</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=400" alt="Galletas Macadamia">
+                    <h3>Galletas de chocolate blanco y macadamia (x6)</h3>
+                    <p class="price">$3.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="product-card" data-tipo="panes">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&q=80&w=400" alt="Pan de Pita">
+                    <h3>Pan de pita artesanal blanco (Pack x6)</h3>
+                    <p class="price">$2.15</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="reposteria">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=400" alt="Brownies Fudgy">
+                    <h3>Brownies húmedos de chocolate amargo (x4)</h3>
+                    <p class="price">$3.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="pastel">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQApp5SbPSA__KpbdZfggHOAswLbWoOIFwbElkaotVsXg&s=10" alt="Tarta de Zanahoria">
+                    <h3>Tarta de zanahoria y nueces (Carrot Cake)</h3>
+                    <p class="price">$12.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 6 -->
+                <div class="product-card" data-tipo="salados">
+                    <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?auto=format&fit=crop&q=80&w=400" alt="Pan de Cebolla">
+                    <h3>Trenza de pan con cebolla caramelizada y queso</h3>
+                    <p class="price">$3.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="bolleria">
+                    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&q=80&w=400" alt="Ensaimada">
+                    <h3>Ensaimada mallorquina espolvoreada con azúcar</h3>
+                    <p class="price">$2.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=400" alt="Polvorones">
+                    <h3>Polvorones artesanales de almendra (250g)</h3>
+                    <p class="price">$3.70</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="Panaderia.html" class="page-btn">1</a>
+                <a href="Panaderia2.html" class="page-btn active">2</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoHelado(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

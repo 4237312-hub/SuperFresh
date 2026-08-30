@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Ofertas Especiales</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="ofertas.html" class="active">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html">Sesión</a></li>
+                <!-- Nuevo elemento: Mi Carrito -->
+                <li><a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                     <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYMlj_1EIlFUSiyBr0kql8s8dpbXnvHe1MWW9IsMp4BA&s=10" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+    
+    
+
+    <main>
+        <section class="hero">
+            <h1>🔥 Descuentos de la Semana</h1>
+            <p>Aprovecha los precios rebajados antes de que se agoten las existencias.</p>
+        </section>
+<div class="product-grid">
+        <!-- Fila 1: Producto 1 -->
+        <article class="card">
+            <span class="badge-discount">-25%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80" alt="Ensalada Cesar">
+            </div>
+            <div class="card-body">
+                <h3>Ensalada Cesar Preparada 300g</h3>
+                <div class="price-container">
+                    <span class="old-price">$4.00</span>
+                    <span class="price">$3.00</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 1: Producto 2 -->
+        <article class="card">
+            <span class="badge-discount">-30%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80" alt="Hamburguesas Pack">
+            </div>
+            <div class="card-body">
+                <h3>Pack Hamburguesas Carne de Res x4</h3>
+                <div class="price-container">
+                    <span class="old-price">$6.50</span>
+                    <span class="price">$4.55</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 1: Producto 3 -->
+        <article class="card">
+            <span class="badge-discount">-15%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80" alt="Jugo de Naranja">
+            </div>
+            <div class="card-body">
+                <h3>Jugo de Naranja 100% Natural 1L</h3>
+                <div class="price-container">
+                    <span class="old-price">$2.80</span>
+                    <span class="price">$2.38</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 2: Producto 4 -->
+        <article class="card">
+            <span class="badge-discount">-40%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400&q=80" alt="Galletas Integrales">
+            </div>
+            <div class="card-body">
+                <h3>Galletas Integrales Avena y Miel 250g</h3>
+                <div class="price-container">
+                    <span class="old-price">$3.20</span>
+                    <span class="price">$1.92</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 2: Producto 5 -->
+        <article class="card">
+            <span class="badge-discount">-20%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80" alt="Sandwich Triangulos">
+            </div>
+            <div class="card-body">
+                <h3>Sandwich Mixto Jamón y Queso</h3>
+                <div class="price-container">
+                    <span class="old-price">$2.50</span>
+                    <span class="price">$2.00</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 2: Producto 6 -->
+        <article class="card">
+            <span class="badge-discount">-35%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80" alt="Pizza Familiar">
+            </div>
+            <div class="card-body">
+                <h3>Pizza Pepperoni Congelada 500g</h3>
+                <div class="price-container">
+                    <span class="old-price">$8.00</span>
+                    <span class="price">$5.20</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 3: Producto 7 -->
+        <article class="card">
+            <span class="badge-discount">-50%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=400&q=80" alt="Bebida Energética">
+            </div>
+            <div class="card-body">
+                <h3>Pack Bebidas Frutales x4</h3>
+                <div class="price-container">
+                    <span class="old-price">$5.00</span>
+                    <span class="price">$2.50</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 3: Producto 8 -->
+        <article class="card">
+            <span class="badge-discount">-10%</span>
+            <div class="card-image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSHiqEzTN3aEIBPUqBhqoEexIF2MtfyPc8DZSPLKGFlA&s=10" alt="Queso Gouda">
+            </div>
+            <div class="card-body">
+                <h3>Queso Gouda Rebanado 200g</h3>
+                <div class="price-container">
+                    <span class="old-price">$3.50</span>
+                    <span class="price">$3.15</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 3: Producto 9 -->
+        <article class="card">
+            <span class="badge-discount">-18%</span>
+            <div class="card-image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA5XUAc1vGZXQQqnjXahq_QUMUke7VoIxD1-pAO19pRQ&s=10" alt="Papas Fritas">
+            </div>
+            <div class="card-body">
+                <h3>Papas Fritas Lisas Tamaño Familiar</h3>
+                <div class="price-container">
+                    <span class="old-price">$2.20</span>
+                    <span class="price">$1.80</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 4: Producto 10 -->
+        <article class="card">
+            <span class="badge-discount">-22%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Pastel de Chocolate">
+            </div>
+            <div class="card-body">
+                <h3>Pastel de Chocolate Porción Individual</h3>
+                <div class="price-container">
+                    <span class="old-price">$3.80</span>
+                    <span class="price">$2.96</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 4: Producto 11 -->
+        <article class="card">
+            <span class="badge-discount">-15%</span>
+            <div class="card-image-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2rZ0oH0juzdK3s-tbarjQu9CNIhbRi72GtzHeUKyHJQ&s=10" alt="Café molido">
+            </div>
+            <div class="card-body">
+                <h3>Café Molido Tueste Medio 250g</h3>
+                <div class="price-container">
+                    <span class="old-price">$4.50</span>
+                    <span class="price">$3.82</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+
+        <!-- Fila 4: Producto 12 -->
+        <article class="card">
+            <span class="badge-discount">-28%</span>
+            <div class="card-image-box">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80" alt="Hamburguesa Doble">
+            </div>
+            <div class="card-body">
+                <h3>Combo Hamburguesa Doble con Queso</h3>
+                <div class="price-container">
+                    <span class="old-price">$5.50</span>
+                    <span class="price">$3.96</span>
+                </div>
+                <button class="btn btn-primary">Agregar al Carrito</button>
+            </div>
+        </article>
+    </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SuperFresh Supermercados. Todos los derechos reservados.</p>
+    </footer>
+
+<script src="js/main.js"></script>
+<script>
+    // 1. Verificación de sesión en localStorage
+    function usuarioTieneSesion() {
+        return localStorage.getItem('superfresh_logged_in') === 'true';
+    }
+
+    // 2. Crear y mostrar el modal emergente si no hay sesión
+    function mostrarModalLogin() {
+        let modal = document.getElementById('login-modal');
+        if (!modal) {
+            modal = document.createElement('div');
+            modal.id = 'login-modal';
+            modal.className = 'modal-overlay';
+            modal.innerHTML = `
+                <div class="modal-content">
+                    <span class="modal-icon">🔒</span>
+                    <h3>Sesión no iniciada</h3>
+                    <p>Debes iniciar sesión para poder agregar productos y realizar compras.</p>
+                    <div class="modal-buttons">
+                        <button class="btn-cancel" onclick="cerrarModalLogin()">Cancelar</button>
+                        <button class="btn-login" onclick="irAlLogin()">Iniciar sesión</button>
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+        modal.style.display = 'flex';
+    }
+
+    function cerrarModalLogin() {
+        const modal = document.getElementById('login-modal');
+        if (modal) modal.style.display = 'none';
+    }
+
+    function irAlLogin() {
+        cerrarModalLogin();
+        // Si tienes una sección de login en la misma página la desplaza, sino redirige a login.html
+        const seccionLogin = document.getElementById('login-section') || document.getElementById('login');
+        if (seccionLogin) {
+            seccionLogin.scrollIntoView({ behavior: 'smooth' });
+        } else {
+            window.location.href = 'login.html';
+        }
+    }
+
+    // 3. Guardar en el carrito (localStorage)
+    function agregarAlCarrito(nombre, precio, imagen) {
+        let carrito = JSON.parse(localStorage.getItem('superfresh_cart')) || [];
+        const index = carrito.findIndex(item => item.nombre === nombre);
+
+        if (index !== -1) {
+            carrito[index].cantidad += 1;
+        } else {
+            carrito.push({
+                nombre: nombre,
+                precio: parseFloat(precio.replace('$', '')),
+                imagen: imagen,
+                cantidad: 1
+            });
+        }
+
+        localStorage.setItem('superfresh_cart', JSON.stringify(carrito));
+        
+        // Actualizar contador del header si existe
+        const badge = document.querySelector('.cart-count');
+        if (badge) {
+            const totalItems = carrito.reduce((sum, item) => sum + item.cantidad, 0);
+            badge.textContent = totalItems;
+        }
+
+        alert(`¡${nombre} se agregó al carrito!`);
+    }
+
+    // 4. Capturador de clics adaptado a tu clase .card
+    document.addEventListener('click', function (event) {
+        const boton = event.target.closest('.btn');
+        if (!boton) return;
+
+        // Subir al contenedor principal de la tarjeta
+        const tarjeta = boton.closest('.card');
+        
+        // Si el botón está dentro de una tarjeta de producto
+        if (tarjeta) {
+            event.preventDefault();
+
+            // Verificar sesión
+            if (!usuarioTieneSesion()) {
+                mostrarModalLogin();
+                return;
+            }
+
+            // Extraer datos desde card-body y card-image-box
+            const nombreEl = tarjeta.querySelector('h3');
+            const precioEl = tarjeta.querySelector('.price');
+            const imagenEl = tarjeta.querySelector('img');
+
+            const nombre = nombreEl ? nombreEl.textContent.trim() : 'Producto';
+            const precio = precioEl ? precioEl.textContent.trim() : '$0.00';
+            const imagen = imagenEl ? imagenEl.src : '';
+
+            agregarAlCarrito(nombre, precio, imagen);
+        }
+    });
+</script>
+</body>
+</html>
