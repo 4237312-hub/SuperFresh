@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Granos Básicos (Página 1)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=300" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=300" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos (3 por fila) + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo -->
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoHelado('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('arroz', event)">Arroz</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('frijoles', event)">Frijoles y legumbres</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('maiz', event)">Maíz y harinas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('avena', event)">Avena y cereales</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('semillas', event)">Semillas y quinoa</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('pastas', event)">Pastas y fideos</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Granos Básicos - Página 1</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- FILA 1 -->
+                <div class="product-card" data-tipo="arroz">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=400" alt="Arroz Blanco">
+                    <h3>Arroz blanco grano largo precocido (1 kg)</h3>
+                    <p class="price">$1.45</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frijoles">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyP9bzGMMAAc5bw5jd0YgZD9YazswZsdhhKvLke3qdLg&s=10" alt="Frijoles Negros">
+                    <h3>Frijoles negros grano seleccionado (1 kg)</h3>
+                    <p class="price">$1.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="maiz">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvL1dhm4ktrmbRCiQ3sDGfmhyOLU6YuxOqmBjVFAjmQ&s=10" alt="Harina de Maiz">
+                    <h3>Harina de maíz blanco nixtamalizado (1 kg)</h3>
+                    <p class="price">$1.25</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="product-card" data-tipo="frijoles">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5OQpHsXJF1O4zGdMg0zRmRxl78ZUm6j6yysnzFoWmxA&s=10" alt="Lentejas">
+                    <h3>Lentejas de grano entero enriquecidas (500g)</h3>
+                    <p class="price">$1.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="avena">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO91sJKmKudWgaFK0XRIFBPN94ffDVtrX-9IJr9vFHTg&s=10" alt="Avena en Hojuelas">
+                    <h3>Avena integral en hojuelas naturales (800g)</h3>
+                    <p class="price">$2.15</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="semillas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwCzbpdBYIDouQyOKZ1L367B9VEIesxFSg4Gic0u67Bw&s=10" alt="Quinoa Blanca">
+                    <h3>Quinoa blanca orgánica certificada (400g)</h3>
+                    <p class="price">$3.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="product-card" data-tipo="arroz">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPE2z-1x4WXMfopl_ReEbT-fxwZR0btUKpatw6AlG-Ag&s=10" alt="Arroz Integral">
+                    <h3>Arroz integral rico en fibra natural (1 kg)</h3>
+                    <p class="price">$1.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frijoles">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt3jgtDP8mI91nWVu1vvVe-59z5GDVnDJFbHWzdq2VUQ&s=10" alt="Garbanzos">
+                    <h3>Garbanzos secos seleccionados grado A (500g)</h3>
+                    <p class="price">$1.55</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="pastas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLyvRD1P3MApR1ebV0IbrkgmdAFte7O50yUTpDtwhd9g&s=10" alt="Pasta Spaghetti">
+                    <h3>Spaghetti de sémola de trigo duro (500g)</h3>
+                    <p class="price">$0.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="product-card" data-tipo="maiz">
+                    <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&q=80&w=400" alt="Maiz Amarillo">
+                    <h3>Maíz amarillo en grano para palomitas (500g)</h3>
+                    <p class="price">$1.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frijoles">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy35riye6EFF9ucbwojnniqaRrxamsX_hxSd1Mt8PaHw&s=10" alt="Frijoles Rojos">
+                    <h3>Frijoles rojos seda tradicionales (1 kg)</h3>
+                    <p class="price">$2.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="semillas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbRQsvS9gvUJtgBLaEJAHbussvO5Iiz3v4H1wbPtlOhw&s=10" alt="Semillas de Chia">
+                    <h3>Semillas de chía orgánicas enriquecidas con Omega-3 (250g)</h3>
+                    <p class="price">$2.85</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="product-card" data-tipo="arroz">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=400" alt="Arroz Basmati">
+                    <h3>Arroz aromático Basmati de grano extra largo (1 kg)</h3>
+                    <p class="price">$3.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="pastas">
+                    <img src="https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&q=80&w=400" alt="Pasta Penne">
+                    <h3>Pasta estilo Penne Rigate de trigo (500g)</h3>
+                    <p class="price">$0.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="maiz">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCywwgAICE4b-fQiE_mSLbDn7MX4dzG8IqNkl6WGnLFg&s=10" alt="Harina de Trigo">
+                    <h3>Harina de trigo todouso fortificada (1 kg)</h3>
+                    <p class="price">$1.15</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 6 -->
+                <div class="product-card" data-tipo="frijoles">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSXRXmjHF9pb4J8Mrg43LytmggdjEA524HXvvNr63x2A&s" alt="Alubias Blancas">
+                    <h3>Alubias / Frijoles blancos premium (500g)</h3>
+                    <p class="price">$1.75</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="avena">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmHTu76QB4RhhkZxm9gdaga4Ar99gjxlc91S_kitBMGw&s=10" alt="Avena Molida">
+                    <h3>Avena instantánea molida sin azúcar (400g)</h3>
+                    <p class="price">$1.65</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="semillas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ8zIcYhEJTenwz6xUlHjmBj648aWfctb98SQfBb25g&s=10" alt="Linaza Molida">
+                    <h3>Semillas de linaza dorada molida (300g)</h3>
+                    <p class="price">$2.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <!-- PAGINACIÓN -->
+            <div class="pagination">
+                <a href="Granos.html" class="page-btn active">1</a>
+                
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoHelado(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+        
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Productos Congelados (Página 2)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXoAjWlTxr85iAuEioMSKMY3kk7rFzGDCsqVen14SQ4A&s=10" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkRKcgx2tHV2uLDbRVLTBKw2o_wCobfsMyPDjJtOatMQ&s=10" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=300" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos (3 por fila) + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo -->
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoHelado('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('Helado', event)">Helados</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('conos', event)">Conos y barquillos</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('Tacos', event)">Tacos, pizzas y pastas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('Hielo', event)">Hielo empacado</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('papa', event)">Papas congeladas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('Verduras cong', event)">Frutas y Verduras congeladas</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Productos Congelados - Página 2</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- FILA 1 -->
+                <div class="product-card" data-tipo="Helado">
+                    <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&q=80&w=400" alt="Gelato de Pistacho">
+                    <h3>Gelato de pistacho italiano (1L)</h3>
+                    <p class="price">$3.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Tacos">
+                    <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&q=80&w=400" alt="Pizza Cuatro Quesos">
+                    <h3>Pizza congelada 4 quesos cremosos (450g)</h3>
+                    <p class="price">$5.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="papa">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPX-Q5Y4pGPcbHrhYarxQi5kcKq3uEUNYarM4zUS1htQ&s=10" alt="Papas Hash Brown">
+                    <h3>Papas Hash Brown triangulares congeladas</h3>
+                    <p class="price">$2.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="product-card" data-tipo="Verduras cong">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiF9XORXpG7rWCVRLvQqMUbeRWNaL5bKpNNXqrX4bLdw&s=10" alt="Mango en Cubos">
+                    <h3>Mangos congelados en trozos (400g)</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="conos">
+                    <img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&fit=crop&q=80&w=400" alt="Barquillo de Caramelo">
+                    <h3>Barquillos crujientes de caramelo salado (x4)</h3>
+                    <p class="price">$4.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Hielo">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=400" alt="Hielo Esferas">
+                    <h3>Bolsa de hielo en esferas para bebidas (2.5 kg)</h3>
+                    <p class="price">$1.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="product-card" data-tipo="Tacos">
+                    <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&q=80&w=400" alt="Ravioles congelados">
+                    <h3>Ravioles congelados rellenos de espinaca y ricotta</h3>
+                    <p class="price">$3.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Helado">
+                    <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?auto=format&fit=crop&q=80&w=400" alt="Helado de Dulce de Leche">
+                    <h3>Helado cremoso de dulce de leche (1L)</h3>
+                    <p class="price">$2.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Verduras cong">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_XTfhNO-wccw6RdidogSZHZAznv4WhnYXYzGND06tQ&s=10" alt="Maíz Dulce">
+                    <h3>Maíz dulce congelado en grano (500g)</h3>
+                    <p class="price">$1.75</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="product-card" data-tipo="conos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRh2o8UUEwXWa-GDVFqkTZ5V42YbFyJ2q6ZjNHDCbzxQ&s=10" alt="Conos Gigantes">
+                    <h3>Conos gigantes sabor chocolate y avellana (x6)</h3>
+                    <p class="price">$4.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="papa">
+                    <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?auto=format&fit=crop&q=80&w=400" alt="Camotes Fritos">
+                    <h3>Bastones de camote congelados (500g)</h3>
+                    <p class="price">$3.25</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Tacos">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=400" alt="Tacos al Pastor">
+                    <h3>Tacos congelados estilo pastor con queso (x8)</h3>
+                    <p class="price">$4.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="product-card" data-tipo="Hielo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYaNJAVAESLSROnlKcy59H2hadkR8j9IbaK6kDqNOTRQ&s=10" alt="Hielo Gourmet">
+                    <h3>Bolsa de hielo macizo cilíndrico (4 kg)</h3>
+                    <p class="price">$0.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Helado">
+                    <img src="https://images.unsplash.com/photo-1534706936160-d5ee67737249?auto=format&fit=crop&q=80&w=400" alt="Sorbete de Mango">
+                    <h3>Sorbete artesanal de mango y maracuyá</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Verduras cong">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT44lx06U_Gtu5zbWjltiCc3uEQx7yKH-1sLSE316SEKQ&s=10" alt="Brócoli congelado">
+                    <h3>Flores de brócoli congeladas al vapor (450g)</h3>
+                    <p class="price">$1.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 6 -->
+                <div class="product-card" data-tipo="papa">
+                    <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&q=80&w=400" alt="Papas Duquesa">
+                    <h3>Papas duquesa al horno congeladas (750g)</h3>
+                    <p class="price">$2.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="Tacos">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=400" alt="Pizza Barbacoa">
+                    <h3>Pizza congelada de pollo barbacoa (500g)</h3>
+                    <p class="price">$5.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="conos">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=400" alt="Paletas de Fresa">
+                    <h3>Mini barquillos y conitos surtidos de crema (x10)</h3>
+                    <p class="price">$4.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <!-- PAGINACIÓN -->
+            <!-- PAGINACIÓN -->
+            <div class="pagination">
+                <a href="Congelados.html" class="page-btn">1</a>
+                <a href="Congelados2.html" class="page-btn active">2</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoHelado(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>

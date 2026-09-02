@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+                <li><a href="login.html">Sesión</a></li>
+                <li><a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                     <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="layout-grid">
+            <section class="form-container" style="margin: 0;">
+                <h1 class="section-title">Escríbenos</h1>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="asunto">Motivo de consulta:</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="reclamo">Reclamo o Devolución</option>
+                            <option value="sugerencia">Sugerencia</option>
+                            <option value="ventas">Ventas al por mayor</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar Consulta</button>
+                </form>
+            </section>
+
+            <aside>
+                <h2>Atención al Cliente</h2>
+                <p>📍 Calle Principal 123, Ciudad</p>
+                <p>📞 +503 2222-0000</p>
+                <p>✉️ contacto@superfresh.com</p>
+
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=San%20Salvador&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SuperFresh Supermercados. Todos los derechos reservados.</p>
+    </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

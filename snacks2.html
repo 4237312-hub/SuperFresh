@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperFresh - Snacks (Página 1)</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="productos.html" class="logo">🛒 SuperFresh</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="active">Productos</a></li>
+                <li><a href="ofertas.html">Ofertas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" id="auth-nav-btn" class="nav-btn-auth">Sesión</a></li>
+                <li>
+                    <a href="carrito.html" class="cart-link">🛒 Mi Carrito
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SUB-BARRA DE CATEGORÍAS -->
+    <nav class="categories-bar">
+        <div class="categories-container">
+            <a href="Frutas_y_verduras.html" class="category-item cat-frutas">
+                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&q=80&w=300" alt="Frutas" class="category-bg">
+                <span>Frutas y Verduras</span>
+            </a>
+
+            <a href="Lacteos_y_huevos.html" class="category-item cat-lacteos">
+                <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&q=80&w=300" alt="Lácteos" class="category-bg">
+                <span>Lácteos y Huevos</span>
+            </a>
+
+            <a href="Panaderia.html" class="category-item cat-panaderia">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=300" alt="Panadería" class="category-bg">
+                <span>Panadería</span>
+            </a>
+
+            <a href="Carnes.html" class="category-item cat-carnes">
+                <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&q=80&w=300" alt="Carnes" class="category-bg">
+                <span>Carnes</span>
+            </a>
+
+            <a href="Bebidas.html" class="category-item cat-bebidas">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?auto=format&fit=crop&q=80&w=300" alt="Bebidas" class="category-bg">
+                <span>Bebidas</span>
+            </a>
+
+            <a href="Granos.html" class="category-item cat-granos">
+                <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=300" alt="Granos Básicos" class="category-bg">
+                <span>Granos Básicos</span>
+            </a>
+
+            <a href="Snacks.html" class="category-item cat-snacks">
+                <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&q=80&w=300" alt="Snacks" class="category-bg">
+                <span>Snacks</span>
+            </a>
+
+            <a href="Congelados.html" class="category-item cat-congelados">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&q=80&w=300" alt="Congelados" class="category-bg">
+                <span>Productos Congelados</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Layout de Contenido: Sidebar Izquierdo + 18 Productos (3 por fila) + Paginación -->
+    <main class="container catalog-layout">
+        
+        <!-- Sidebar Izquierdo -->
+        <aside class="sidebar-categories">
+            <h3>Categorías</h3>
+            <ul class="filter-list">
+                <li><a href="#" class="filter-link active" onclick="filtrarTipoHelado('todas', event)">Todos (18)</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('papas', event)">Papas y frituras</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('frutos-secos', event)">Frutos secos y semillas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('galletas', event)">Galletas y barritas</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('chocolates', event)">Chocolates y dulces</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('palomitas', event)">Palomitas y nachos</a></li>
+                <li><a href="#" class="filter-link" onclick="filtrarTipoHelado('saludables', event)">Snacks saludables</a></li>
+            </ul>
+        </aside>
+
+        <!-- SECCIÓN DE PRODUCTOS -->
+        <section class="products-section">
+            <h2>Sección de Snacks - Página 2</h2>
+            
+            <div class="products-grid" id="grid-carnes">
+
+                <!-- FILA 1 -->
+                <div class="product-card" data-tipo="papas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEwpFD13IA8ZLiT9ScJ6dbvwJtHDGYenlODCjs_w1_xw&s=10" alt="Papas Fritas Jalapeño">
+                    <h3>Papas fritas con picante especiado y jalapeño (140g)</h3>
+                    <p class="price">$1.80</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frutos-secos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKBiCtF9qetFwZH1nSDJvjY6JsYeY17Bdqko8HrjtZ7g&s=10" alt="Anacardos Tostados">
+                    <h3>Castañas de cajú / Anacardos tostados con pimienta (150g)</h3>
+                    <p class="price">$3.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=400" alt="Galletas de Macadamia">
+                    <h3>Galletas horneadas con macadamia y chocolate blanco (200g)</h3>
+                    <p class="price">$2.45</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 2 -->
+                <div class="product-card" data-tipo="chocolates">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP9H9e4lZHuXwytRFbY8fD1W1bU2E0zOrwFX8kTHd8Ig&s=10" alt="Trufas de Chocolate">
+                    <h3>Trufas artesanales de chocolate amargo espolvoreadas con cacao (120g)</h3>
+                    <p class="price">$4.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="palomitas">
+                    <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&q=80&w=400" alt="Palomitas Queso Cheddar">
+                    <h3>Palomitas de maíz horneadas sabor cheddar blanco (130g)</h3>
+                    <p class="price">$2.30</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="saludables">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4gJcCYgUsvEJ-LixufcaWLGV3I5r_ksriyD5yMDNjsw&s=10" alt="Chips de Plátano">
+                    <h3>Chips de plátano verde tostados con sal marina (160g)</h3>
+                    <p class="price">$1.60</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="product-card" data-tipo="papas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3e6jmfB1PK9c6WMpRXcPhw4wWZwISofTOuV-cpgUk8A&s=10" alt="Nachos Multigrano">
+                    <h3>Totopos multigrano con ajonjolí y chía (200g)</h3>
+                    <p class="price">$2.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frutos-secos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJYD1u6JS3oYcxY7sIGKcW8HIzK_myodUb4p_G2eCNOQ&s=10" alt="Almendras Garrapiñadas">
+                    <h3>Almendras tostadas con miel y canela (180g)</h3>
+                    <p class="price">$3.65</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&q=80&w=400" alt="Barritas de Proteína">
+                    <h3>Barra proteica de cacahuate y mantequilla de maní (Pack x4)</h3>
+                    <p class="price">$3.50</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 4 -->
+                <div class="product-card" data-tipo="chocolates">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTGu5pBsjxMF3O2XbsUtYeCSnPatgRk9-j5r1iO1Lf2A&s=10" alt="Maní con Chocolate">
+                    <h3>Bolas de maní crujiente cubiertas con chocolate con leche (150g)</h3>
+                    <p class="price">$2.20</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="palomitas">
+                    <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&q=80&w=400" alt="Palomitas Dulce y Salado">
+                    <h3>Palomitas de maíz mix estilo Kettle Corn dulce y salado (140g)</h3>
+                    <p class="price">$2.15</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="saludables">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHPNTIsRBKBbX3SMvTSioXmOPEyTiHlXc_XKG0mhSYuA&s=10" alt="Chips de Kale y Manzana">
+                    <h3>Crujientes deshidratados de kale y verduras mixtas (90g)</h3>
+                    <p class="price">$2.75</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="product-card" data-tipo="papas">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjzTPZsFZRsdV0ca1q8sjc7Ck76aXJfohs3VxXDkDJA&s=10" alt="Aros de Cebolla Fritos">
+                    <h3>Aros de maíz estilo cebolla crujiente horneados (130g)</h3>
+                    <p class="price">$1.55</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="frutos-secos">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQceKVxDvlznp_0RX9I0iyu59MVJSuYyu56USMSYjlQXg&s=10" alt="Semillas de Calabaza">
+                    <h3>Nueces de la India y semillas de calabaza tostadas (160g)</h3>
+                    <p class="price">$3.10</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&q=80&w=400" alt="Waffles Holandeses Stroopwafels">
+                    <h3>Galletas Stroopwafel rellenas de caramelo holandés (180g)</h3>
+                    <p class="price">$2.95</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <!-- FILA 6 -->
+                <div class="product-card" data-tipo="chocolates">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz9lSM-m2y1v3OJ0kH0PaODOv-U2ygRiOyaKEwabsZ1Q&s=10" alt="Gomitas Ácidas">
+                    <h3>Gomitas masticables ácidas cubiertas de azúcar cítrico (160g)</h3>
+                    <p class="price">$1.40</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="saludables">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNii7Ab-0ADBz50UoAaLHUAoXDycAWXkE4a8phfuREqg&s=10" alt="Garbanzos Crujientes">
+                    <h3>Garbanzos horneados crujientes sabor a pimentón dulce (110g)</h3>
+                    <p class="price">$1.90</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+                <div class="product-card" data-tipo="galletas">
+                    <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=400" alt="Barritas de Coco">
+                    <h3>Barritas de coco deshidratado bañadas en chocolate oscuro (Pack x3)</h3>
+                    <p class="price">$2.65</p>
+                    <button class="add-btn">Agregar al carrito</button>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="Snacks.html" class="page-btn">1</a>
+                <a href="snacks2.html" class="page-btn active">2</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- SCRIPT DE FILTRADO PARA EL SIDEBAR -->
+    <script>
+        function filtrarTipoHelado(tipo, event) {
+            event.preventDefault();
+            
+            const tarjetas = document.querySelectorAll('.product-card');
+            const enlaces = document.querySelectorAll('.filter-link');
+
+            enlaces.forEach(link => link.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            tarjetas.forEach(tarjeta => {
+                if (tipo === 'todas' || tarjeta.dataset.tipo === tipo) {
+                    tarjeta.style.display = 'block';
+                } else {
+                    tarjeta.style.display = 'none';
+                }
+            });
+        }
+    </script>
+    <script src="carrito.js"></script>
+</body>
+</html>
